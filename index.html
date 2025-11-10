@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audi Evolution - Car Generations Through Time</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    
+</head>
+
+<body>
+   
+    <!-- NavBar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <svg class="audi-logo" viewBox="0 0 280 140" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="40" cy="70" r="30" fill="none" stroke="#99BC85" stroke-width="12"
+                        stroke-linecap="round" />
+                    <circle cx="95" cy="70" r="30" fill="none" stroke="#99BC85" stroke-width="12"
+                        stroke-linecap="round" />
+                    <circle cx="150" cy="70" r="30" fill="none" stroke="#99BC85" stroke-width="12"
+                        stroke-linecap="round" />
+                    <circle cx="205" cy="70" r="30" fill="none" stroke="#99BC85" stroke-width="12"
+                        stroke-linecap="round" />
+                </svg>
+                <span class="logo-text">AUDI</span>
+            </div>
+
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#evolution" class="nav-link">Evolution</a>
+                <a href="#future" class="nav-link">Future</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-buttons">
+                <button class="btn-modern btn-secondary" style="padding: 8px 20px; font-size: 12px;">Sign In</button>
+                <button class="btn-modern btn-primary" style="padding: 8px 20px; font-size: 12px;">Explore</button>
+            </div>
+
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+
+    
+
+    <!-- HeroSection -->
+    <div class="glow" id="glow"></div>
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-text">AUDI EVOLUTION</h1>
+            <p class="subtitle">Experience the Journey of Innovation and Performance Through Generations</p>
+            <button class="btn-modern btn-primary">Scroll to Explore</button>
+        </div>
+        <div class="scroll-indicator">↓ Scroll Down ↓</div>
+    </section>
+
+    <!-- Generations  -->
+    <div class="generations-container">
+        <div class="sticky-content">
+            <div class="gen-wrapper">
+                <div class="car-display">
+                    <img id="carImage" class="car-image active"
+                        src="https://images.unsplash.com/photo-1606611013016-969c19d9ae5d?w=800&q=80" alt="Audi Car">
+                    <div class="hover-info">
+                        <h4>Quick Fact</h4>
+                        <p id="hoverText">Hover over the car to learn more about this iconic generation!</p>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <div class="gen-year" id="genYear">1924</div>
+                    <div class="gen-name" id="genName">Audi Type 1</div>
+
+                    <div class="gen-specs">
+                        <div class="spec">
+                            <div class="spec-label">Engine</div>
+                            <div class="spec-value" id="specEngine">4-Cyl</div>
+                        </div>
+                        <div class="spec">
+                            <div class="spec-label">Power</div>
+                            <div class="spec-value" id="specPower">37 hp</div>
+                        </div>
+                        <div class="spec">
+                            <div class="spec-label">Top Speed</div>
+                            <div class="spec-value" id="specSpeed">80 km/h</div>
+                        </div>
+                    </div>
+
+                    <p class="gen-description" id="genDescription">
+                        The original Audi automobile that started it all. A revolutionary machine for its time with
+                        innovative engineering and luxury design.
+                    </p>
+
+                    <button class="btn-modern btn-secondary">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="future-section" data-aos="fade-in">
+        <div class="future-header">
+            <h2 class="section-title">The Future Journey</h2>
+            <p class="section-subtitle">Discover what lies ahead in Audi's innovative roadmap</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-year">2025</div>
+                    <div class="timeline-title">AI Integration</div>
+                    <p class="timeline-desc">Revolutionary AI-powered driving assistance and personalized user
+                        experiences integrated into every Audi.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2026</div>
+                    <div class="timeline-title">Autonomous Level 4</div>
+                    <p class="timeline-desc">Full autonomous driving capabilities in urban environments, redefining
+                        mobility and safety standards.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <div class="timeline-year">2028</div>
+                    <div class="timeline-title">Solid-State Batteries</div>
+                    <p class="timeline-desc">Next-generation battery technology delivering 800+ km range with 80% faster
+                        charging times.</p>
+                </div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-year">2030</div>
+                    <div class="timeline-title">Carbon Neutral Audi</div>
+                    <p class="timeline-desc">Complete carbon neutrality across manufacturing and operations, leading the
+                        industry toward sustainability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- product section -->
+    <section class="products-section" data-aos="fade-up">
+        <div class="future-header">
+            <h2 class="section-title">Our New Products</h2>
+            <p class="section-subtitle">Cutting-edge vehicles designed for tomorrow's roads</p>
+        </div>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-name">e-tron GT Pro</div>
+                <p class="product-features">The ultimate electric performance sedan with unprecedented power and range.</p>
+                <ul class="feature-list">
+                    <li>800V charging system</li>
+                    <li>750 hp dual motors</li>
+                    <li>600+ km range</li>
+                    <li>2.9s 0-100 km/h</li>
+                </ul>
+            </div>
+
+            <div class="product-card">
+                <div class="product-name">AI Q7 Concept</div>
+                <p class="product-features">Advanced luxury SUV with integrated artificial intelligence for seamless connectivity.</p>
+                <ul class="feature-list">
+                    <li>Level 4 autonomy</li>
+                    <li>Holographic interface</li>
+                    <li>Predictive AI assistant</li>
+                    <li>Solar roof charging</li>
+                </ul>
+            </div>
+
+            <div class="product-card">
+                <div class="product-name">Audi A2 Urban</div>
+                <p class="product-features">Compact electric city car designed for sustainable urban mobility and style.</p>
+                <ul class="feature-list">
+                    <li>300 km city range</li>
+                    <li>Ultra-efficient motor</li>
+                    <li>Modular design</li>
+                    <li>Smart parking assist</li>
+                </ul>
+            </div>
+
+            <div class="product-card">
+                <div class="product-name">RS e-tron Xtreme</div>
+                <p class="product-features">Hypercar-inspired electric track machine for the ultimate driving experience.</p>
+                <ul class="feature-list">
+                    <li>1000 hp quad motors</li>
+                    <li>250+ mph top speed</li>
+                    <li>Carbon fiber chassis</li>
+                    <li>Formula E technology</li>
+                </ul>
+            </div>
+
+            <div class="product-card">
+                <div class="product-name">Audi Q9 Eco</div>
+                <p class="product-features">Premium 7-seater electric SUV with sustainable materials and eco-conscious design.</p>
+                <ul class="feature-list">
+                    <li>7-seat configuration</li>
+                    <li>800 km range</li>
+                    <li>Recycled materials</li>
+                    <li>Vehicle-to-grid tech</li>
+                </ul>
+            </div>
+
+            <div class="product-card">
+                <div class="product-name">Audi Sphere Vision</div>
+                <p class="product-features">Concept vehicle showcasing the future of autonomous luxury mobility and design.</p>
+                <ul class="feature-list">
+                    <li>Futuristic design</li>
+                    <li>Full autonomy ready</li>
+                    <li>Panoramic displays</li>
+                    <li>IoT integration</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section" data-aos="fade-in">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>About Audi</h3>
+                <ul>
+                    <li><a href="#">Our History</a></li>
+                    <li><a href="#">Innovation</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Products</h3>
+                <ul>
+                    <li><a href="#">E-Tron Series</a></li>
+                    <li><a href="#">RS Models</a></li>
+                    <li><a href="#">A-Series</a></li>
+                    <li><a href="#">Q-Series</a></li>
+                    <li><a href="#">Concept Cars</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Customer Service</a></li>
+                    <li><a href="#">Warranty</a></li>
+                    <li><a href="#">Service Centers</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p style="color: #aaa; margin-bottom: 1.5rem;">Get in touch with our team for inquiries and support.</p>
+                <form class="contact-form">
+                    <input type="email" class="form-input" placeholder="Your Email" required>
+                    <input type="text" class="form-input" placeholder="Subject" required>
+                    <textarea class="form-input" placeholder="Your Message" rows="4" required></textarea>
+                    <button type="submit" class="btn-modern btn-primary">Send Message</button>
+                </form>
+                <div class="social-links">
+                    <a href="#" class="social-link">f</a>
+                    <a href="#" class="social-link">𝕏</a>
+                    <a href="#" class="social-link">in</a>
+                    <a href="#" class="social-link">ig</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Audi Evolution. All Rights Reserved. | <a href="#"
+                    style="color: #99BC85; text-decoration: none;">Privacy Policy</a> | <a href="#"
+                    style="color: #99BC85; text-decoration: none;">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <script>
+        
+        const generations = [
+            {
+                year: '1924',
+                name: 'Audi Type 1',
+                engine: '4-Cyl',
+                power: '37 hp',
+                speed: '80 km/h',
+                description: 'The original Audi automobile that started it all. A revolutionary machine for its time with innovative engineering and luxury design.',
+                hover: 'The foundation of Audi excellence. This pioneering vehicle established quality standards that continue today.',
+                image: 'https://www.supercars.net/blog/wp-content/uploads/2020/10/audi_typ_ss_1929_photos_1-e1603840213570.jpg',
+                isElectric: false
+            },
+            {
+                year: '1972',
+                name: 'Audi 80',
+                engine: '4-Cyl',
+                power: '80 hp',
+                speed: '175 km/h',
+                description: 'A game-changer in the automotive industry. The Audi 80 introduced front-wheel drive technology and became an instant classic.',
+                hover: 'Front-wheel drive revolution. The Audi 80 proved that FWD could deliver performance and sophistication.',
+                image: 'https://wallpaperaccess.com/full/4634029.jpg',
+                isElectric: false
+            },
+            {
+                year: '1980',
+                name: 'Audi Quattro',
+                engine: '5-Cyl Turbo',
+                power: '200 hp',
+                speed: '210 km/h',
+                description: 'Legendary for pioneering all-wheel drive technology. The Quattro revolutionized performance driving and dominated rally championships.',
+                hover: 'Quattro AWD system debuted here. It transformed how cars handle and became synonymous with Audi performance.',
+                image: 'https://cdn.classicdigest.com/live/carimg/131801_131900/131808_f6585ab9ab3c9c24.jpg',
+                isElectric: false
+            },
+            {
+                year: '1994',
+                name: 'Audi A4',
+                engine: '1.8L Turbo',
+                power: '150 hp',
+                speed: '210 km/h',
+                description: 'A premium compact sedan that set new standards. The A4 combined elegance, performance, and technology in perfect harmony.',
+                hover: 'Premium compact revolution. The A4 redefined the segment with its elegant design and dynamic handling.',
+                image: 'https://mundotuerca.cl/wp-content/uploads/2023/02/que-audi-sale-en-1994-1.jpg',
+                isElectric: false
+            },
+            {
+                year: '2011',
+                name: 'Audi A6 C7',
+                engine: '3.0L V6',
+                power: '310 hp',
+                speed: '245 km/h',
+                description: 'Modern luxury redefined. The C7 generation featured advanced LED lighting, sophisticated infotainment, and exceptional handling dynamics.',
+                hover: 'Technological marvel of its era. The A6 C7 introduced Matrix LED headlights and a revolutionary MMI system.',
+                image: 'https://backiee.com/static/wallpapers/1000x563/392482.jpg',
+                isElectric: false
+            },
+            {
+                year: '2019',
+                name: 'Audi e-tron',
+                engine: 'Electric',
+                power: '355 hp',
+                speed: '200 km/h',
+                description: 'The future is electric. Audi\'s first fully electric SUV combines sustainability with performance, setting a new standard for eco-friendly luxury.',
+                hover: 'Electric revolution begins. The e-tron proves that zero-emissions can deliver premium performance.',
+                image: 'https://images.hindustantimes.com/auto/img/2024/06/19/1600x900/2025_Audi_RS_e-tron_GT_Performance_1718803654583_1718803657607.jpg',
+                isElectric: true
+            },
+            {
+                year: '2021',
+                name: 'Audi RS e-tron GT',
+                engine: 'Dual Motor Electric',
+                power: '637 hp',
+                speed: '250 km/h',
+                description: 'Pure electric performance. With 637 hp and cutting-edge technology, this sports car proves that electric vehicles can be thrilling.',
+                hover: 'Electric performance extreme. 0-60 mph in 3.4 seconds. The future of Audi is now.',
+                image: 'https://i.ytimg.com/vi/TUmU0oxUVgA/maxresdefault.jpg',
+                isElectric: true
+            }
+        ];
+
+        let currentGen = 0;
+        const totalGens = generations.length;
+
+        function updateGeneration(index) {
+            const gen = generations[index];
+            const carImage = document.getElementById('carImage');
+            const infoSection = document.querySelector('.info-section');
+            const genContainer = document.querySelector('.generations-container');
+            const glow = document.getElementById('glow');
+
+            
+            carImage.classList.remove('active');
+            carImage.classList.add('leaving');
+            infoSection.classList.add('leaving');
+
+           
+            if (gen.isElectric) {
+                genContainer.classList.add('green-theme');
+                const stickyContent = document.querySelector('.sticky-content');
+                stickyContent.classList.add('green-theme');
+                glow.classList.add('green');
+            } else {
+                genContainer.classList.remove('green-theme');
+                const stickyContent = document.querySelector('.sticky-content');
+                stickyContent.classList.remove('green-theme');
+                glow.classList.remove('green');
+            }
+
+            setTimeout(() => {
+                document.getElementById('genYear').textContent = gen.year;
+                document.getElementById('genName').textContent = gen.name;
+                document.getElementById('specEngine').textContent = gen.engine;
+                document.getElementById('specPower').textContent = gen.power;
+                document.getElementById('specSpeed').textContent = gen.speed;
+                document.getElementById('genDescription').textContent = gen.description;
+                document.getElementById('hoverText').textContent = gen.hover;
+                carImage.src = gen.image;
+
+                carImage.classList.remove('leaving');
+                carImage.classList.add('active');
+                infoSection.classList.remove('leaving');
+            }, 400);
+
+            currentGen = index;
+        }
+
+      
+        window.addEventListener('scroll', () => {
+            const genContainer = document.querySelector('.generations-container');
+            const genContainerTop = genContainer.offsetTop;
+            const genContainerHeight = genContainer.offsetHeight;
+            const scrollPos = window.scrollY - genContainerTop;
+
+            if (scrollPos >= 0 && scrollPos < genContainerHeight) { 
+                const sectionHeight = genContainerHeight / totalGens;
+                const newGen = Math.floor(scrollPos / sectionHeight);
+                if (newGen < totalGens && newGen !== currentGen) {
+                    updateGeneration(newGen);
+                }
+            }
+
+          
+        });
+        updateGeneration(0);
+    </script>
+    
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 2000, 
+    once: false,     
+  });
+</script>
+
+</body>
+
+</html>
